@@ -784,8 +784,7 @@ fun GarageStageCanvas(
 
         // Wall Sign "ROCKET RACING" inside garage
         Text(
-            "ROCKET
-RACING",
+            "ROCKET RACING",
             color = Color.White.copy(alpha = 0.32f),
             fontWeight = FontWeight.Black,
             fontSize = 24.sp,
